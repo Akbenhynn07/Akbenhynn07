@@ -1,10 +1,8 @@
 # Hi, I'm Akshay Benhynn Yendloori
 
-B.Tech Student – Malla Reddy University, Hyderabad
+I study the reliability of AI systems in real-world environments, focusing on speech-based agents and autonomous decision-making.
 
-I build AI systems that interact with the real world using speech, data, and machine learning.
-
-My long-term goal is to research intelligent systems for public infrastructure and human–AI interaction.
+My work explores how errors in perception (speech), reasoning, and execution affect real-world task outcomes.
 
 ---
 
